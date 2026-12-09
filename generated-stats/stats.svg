@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Taiizor's GitHub Stats, Rank: A+</title>
-        <desc id="descId">Total Stars Earned: 4837, Total Commits  : 16806, Total PRs: 242, Total Issues: 225, Contributed to (last year): 74</desc>
+        <desc id="descId">Total Stars Earned: 4842, Total Commits  : 16828, Total PRs: 242, Total Issues: 225, Contributed to (last year): 74</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 3.6905876572687393;
+        stroke-dashoffset: 3.689706072912391;
       }
     }
   

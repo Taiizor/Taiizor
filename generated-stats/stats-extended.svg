@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Taiizor's GitHub Stats, Rank: A+</title>
-        <desc id="descId">Total Stars Earned: 4857, Total Commits  : 16855, Total PRs: 245, Total PRs Merged: 195, Merged PRs Percentage: 79.59, Total PRs Reviewed: 369, Total Issues: 225, Total Discussions Started: 43, Total Discussions Answered: 24, Contributed to (last year): 74</desc>
+        <desc id="descId">Total Stars Earned: 4857, Total Commits  : 16864, Total PRs: 245, Total PRs Merged: 195, Merged PRs Percentage: 79.59, Total PRs Reviewed: 369, Total Issues: 225, Total Discussions Started: 43, Total Discussions Answered: 24, Contributed to (last year): 74</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 3.5977160606384615;
+        stroke-dashoffset: 3.5960090237535236;
       }
     }
   
